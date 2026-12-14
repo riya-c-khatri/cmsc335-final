@@ -1,6 +1,6 @@
 **Submitted by:** Riya Khatri (rkhatri2)
 
-**Group Members:** None
+**Group Members:** Riya Khatri (rkhatri2)
 
 **App Description:** My project is a christmas wishlist app that allows user login/signup. It also allows you to share the link with others so they can mark gifts as purchased! 
 

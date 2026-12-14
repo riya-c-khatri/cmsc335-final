@@ -1,0 +1,179 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 50px 14px;
+    min-height: 100vh;
+    background-color: #3a0f14;
+    color: #3b2a1c;
+    font-family: "Jost", sans-serif;
+    font-size: 17px;
+}
+
+main {
+    position: relative;
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 30px 40px 40px;
+    background-color: #eee5cf;
+    border-radius: 44px;
+    border: 2px solid #b39352;
+    outline: 6px solid #eee5cf;
+    outline-offset: 0;
+}
+
+h1,
+h2 {
+    font-family: "Cormorant Garamond", serif;
+}
+
+h1 {
+    text-align: center;
+    font-size: 62px;
+    margin: 0 0 24px;
+    padding-bottom: 20px;
+    border-bottom: 1px solid #b39352;
+}
+
+h1 span {
+    font-family: "Pinyon Script", cursive;
+    font-weight: 400;
+    font-size: 1.3em;
+    color: #9b2c36;
+}
+
+h2 {
+    font-size: 30px;
+    margin: 0 0 8px;
+}
+
+.center {
+    text-align: center;
+}
+
+.card {
+    background-color: #f8f2e0;
+    border: 1px solid #cdb98a;
+    border-radius: 16px;
+    padding: 20px;
+    margin-bottom: 18px;
+    overflow-wrap: anywhere;
+}
+
+.two {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 14px;
+    align-items: start;
+}
+
+.two label {
+    margin: 0;
+}
+
+.two>button {
+    grid-column: 1 / -1;
+}
+
+.wish {
+    display: flex;
+    gap: 24px;
+}
+
+.wish img {
+    width: 150px;
+    height: 180px;
+    flex-shrink: 0;
+    object-fit: cover;
+    border-radius: 10px;
+    background-color: #eadfc2;
+}
+
+.done {
+    opacity: .55;
+}
+
+.done h2 {
+    text-decoration: line-through;
+}
+
+.price {
+    display: inline-block;
+    border: 1px solid #b39352;
+    border-radius: 999px;
+    padding: 4px 18px;
+    margin: 0;
+    color: #7a5c22;
+    font-weight: 600;
+}
+
+label {
+    display: block;
+    margin-bottom: 16px;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    font-size: 12px;
+    font-weight: 600;
+    color: #7a5c22;
+}
+
+input,
+select {
+    display: block;
+    width: 100%;
+    margin-top: 6px;
+    padding: 10px 12px;
+    background-color: #f8f2e0;
+    color: #3b2a1c;
+    border: 1px solid #cdb98a;
+    border-radius: 8px;
+    font: 16px "Jost", sans-serif;
+}
+
+a {
+    color: #9b2c36;
+}
+
+button {
+    background-color: #9b2c36;
+    color: #fff8ea;
+    border: 1px solid #9b2c36;
+    border-radius: 999px;
+    padding: 10px 22px;
+    font: 600 15px "Jost", sans-serif;
+    cursor: pointer;
+}
+
+.outline {
+    background-color: transparent;
+    color: #9b2c36;
+}
+
+@media (max-width: 600px) {
+    main {
+        padding: 24px 20px;
+    }
+
+    h1 {
+        font-size: 42px;
+    }
+
+    .wish {
+        gap: 14px;
+    }
+
+    .wish img {
+        width: 90px;
+        height: 110px;
+    }
+}
+
+.wish form {
+    margin-top: 14px;
+}
+
+.two .card label {
+    margin-bottom: 14px;
+}

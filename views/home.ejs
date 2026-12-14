@@ -1,0 +1,25 @@
+<%- include("top") %>
+  <h1>Christmas <span>Wishlist</span></h1>
+  <% if (error) { %>
+    <p class="center">
+      <%= error %>
+    </p>
+    <% } %>
+      <div class="two">
+        <form class="card" method="post" action="/login">
+          <h2>log in</h2>
+          <label>username <input name="username" required></label>
+          <label>password <input type="password" name="password" required></label>
+          <button>log in</button>
+        </form>
+        <form class="card" method="post" action="/signup">
+          <h2>sign up</h2>
+          <label>username <input name="username" required></label>
+          <label>password <input type="password" name="password" required></label>
+          <button>create account</button>
+        </form>
+      </div>
+      </main>
+      </body>
+
+      </html>
